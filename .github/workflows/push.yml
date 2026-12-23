@@ -36,4 +36,5 @@ jobs:
             ${{ secrets.DOCKERHUB_USERNAME }}/docker-project:${{ github.sha }}
 
       - name: Output image digest
-        run: echo "Image digest: ${{ steps.build-push.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
+        run: |
+          echo "Image digest: ${{ steps.build-push.outputs.digest }}" >> $GITHUB_STEP_SUMMARY
