@@ -26,7 +26,7 @@ make ci
 ```
 
 ## Образ на Docker Hub
-* **Образ:** `lowtab/docker-project` ([Docker Hub](https://https://docker.com/r/lowtab/docker-project))
+
 * **Образ:** `lowtab/docker-project` ([Docker Hub](https://docker.com))
 
 Узнать, из какого коммита собран образ, можно по тегу с полным SHA коммита или сверив `digest` из сводки **GitHub Actions** командой:
