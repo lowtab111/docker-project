@@ -1,0 +1,7 @@
+services:
+  app:
+    image: lowtab/docker-project
+    build:
+      context: .
+      dockerfile: Dockerfile.production
+    command: make test
